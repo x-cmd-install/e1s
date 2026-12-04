@@ -14,15 +14,15 @@ x install e1s
 
 ## Code insight
 
-Total: **9,380** lines of code across **73** files in the top 5 languages.
+Total: **9,758** lines of code across **78** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,377 | 494 | 1,177 | 61 |
-| Hcl | 932 | 96 | 147 | 9 |
+| Go | 8,638 | 525 | 1,196 | 64 |
+| Hcl | 1,033 | 105 | 154 | 10 |
 | Dockerfile | 33 | 8 | 12 | 1 |
+| Yaml | 33 | 14 | 4 | 2 |
 | Makefile | 21 | 0 | 8 | 1 |
-| Yaml | 17 | 4 | 1 | 1 |
 
 ## Source
 
@@ -32,39 +32,39 @@ Total: **9,380** lines of code across **73** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.0.0` (2026-09-07)
-- **Last commit**: 2026-10-05
+- **Latest**: `v2.1.0` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 951 · **Forks**: 46 · **Open issues**: 46 · **Contributors**: 11
+- **Stars**: 951 · **Forks**: 46 · **Open issues**: 46 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 198 · **Open PRs**: 9 · **Closed issues**: 45 · **Open issues**: 1 · **Commits**: 382
+- **Releases**: 57 · **Merged PRs**: 202 · **Open PRs**: 0 · **Closed issues**: 46 · **Open issues**: 0 · **Commits**: 387
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 1 | 8 | 0 | 1 | 0 |
-| 90d | 2026-09-03 | 1 | 7 | 9 | 0 | 1 | 9 |
-| last180d | 2026-06-05 | 3 | 10 | 9 | 0 | 1 | 12 |
-| 360d | 2025-12-07 | 7 | 33 | 9 | 4 | 1 | 46 |
-| last720d | 2024-12-12 | 17 | 62 | 9 | 17 | 1 | 96 |
+| 30d | 2026-11-04 | 1 | 3 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 1 | 3 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-05 | 2 | 11 | 0 | 1 | 0 | 0 |
+| last180d | 2026-06-07 | 4 | 13 | 0 | 1 | 0 | 0 |
+| 360d | 2025-12-09 | 8 | 37 | 0 | 5 | 0 | 0 |
+| last720d | 2024-12-14 | 18 | 66 | 0 | 18 | 0 | 101 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [e1s_2.0.0_checksums.txt](https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_checksums.txt) | 478 B | `other` |
-| [e1s_2.0.0_darwin_all.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_darwin_all.tar.gz) | 17.8 MiB | `native/darwin/x64` |
-| [e1s_2.0.0_linux_amd64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_linux_amd64.tar.gz) | 9.1 MiB | `native/linux/x64` |
-| [e1s_2.0.0_linux_arm64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_linux_arm64.tar.gz) | 8.0 MiB | `native/linux/arm64` |
-| [e1s_2.0.0_windows_amd64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_windows_amd64.tar.gz) | 9.4 MiB | `native/win/x64` |
-| [e1s_2.0.0_windows_arm64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_windows_arm64.tar.gz) | 8.2 MiB | `native/win/arm64` |
+| [e1s_2.1.0_checksums.txt](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_checksums.txt) | 478 B | `other` |
+| [e1s_2.1.0_darwin_all.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_darwin_all.tar.gz) | 17.0 MiB | `native/darwin/x64` |
+| [e1s_2.1.0_linux_amd64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_linux_amd64.tar.gz) | 8.6 MiB | `native/linux/x64` |
+| [e1s_2.1.0_linux_arm64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_linux_arm64.tar.gz) | 7.7 MiB | `native/linux/arm64` |
+| [e1s_2.1.0_windows_amd64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_amd64.tar.gz) | 8.9 MiB | `native/win/x64` |
+| [e1s_2.1.0_windows_arm64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_arm64.tar.gz) | 7.8 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for e1s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:24:55Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:56:07Z._
