@@ -38,7 +38,7 @@ x install e1s
 
 ## 流行度
 
-- **Star**: 951 · **Fork**: 46 · **开放 issue**: 46 · **贡献者**: 14
+- **Star**: 952 · **Fork**: 46 · **开放 issue**: 46 · **贡献者**: 14
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install e1s
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 3 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 3 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-05 | 2 | 11 | 0 | 1 | 0 | 0 |
-| last180d | 2026-06-07 | 4 | 13 | 0 | 1 | 0 | 0 |
-| 360d | 2025-12-09 | 8 | 37 | 0 | 5 | 0 | 0 |
-| last720d | 2024-12-14 | 18 | 66 | 0 | 18 | 0 | 101 |
+| 30d | 2026-11-05 | 1 | 3 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-06 | 1 | 3 | 0 | 1 | 0 | 5 |
+| 90d | 2026-09-06 | 2 | 11 | 0 | 1 | 0 | 14 |
+| last180d | 2026-06-08 | 3 | 13 | 0 | 1 | 0 | 17 |
+| 360d | 2025-12-10 | 8 | 37 | 0 | 5 | 0 | 51 |
+| last720d | 2024-12-15 | 18 | 66 | 0 | 18 | 0 | 101 |
 
 ## Release 资产
 
@@ -66,6 +66,15 @@ x install e1s
 | [e1s_2.1.0_windows_amd64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_amd64.tar.gz) | 8.9 MiB | `native/win/x64` |
 | [e1s_2.1.0_windows_arm64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_arm64.tar.gz) | 7.8 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/e1s) 上共有 **11** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.1.0` | ✅ latest |
+| Nix unstable | `2.0.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 e1s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `e1s` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -75,4 +84,4 @@ e1s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:56:07Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:26:08Z._
