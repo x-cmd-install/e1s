@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17787192,
       "digest": "sha256:2fe23d486b0a17fe476a3cfc9b327c0379e5392c223ce45f94549b4f7c1be43c",
-      "download_count": 39,
+      "download_count": 114,
       "created_at": "2026-12-03T13:27:34Z",
       "updated_at": "2026-12-03T13:27:35Z",
       "browser_download_url": "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_darwin_all.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9055424,
       "digest": "sha256:4c74ce92874647a8b89ca596505d9f846bbbd180e741ada536f758f853111d48",
-      "download_count": 158,
+      "download_count": 617,
       "created_at": "2026-12-03T13:27:33Z",
       "updated_at": "2026-12-03T13:27:34Z",
       "browser_download_url": "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_linux_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8068865,
       "digest": "sha256:7b88b119b38801f76c7ced105ca45952bb9fe8e1b06578235611b847ec352383",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-12-03T13:27:33Z",
       "updated_at": "2026-12-03T13:27:34Z",
       "browser_download_url": "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9343289,
       "digest": "sha256:710bce9d37cf71a7f3a5b3d18e6174d8b4ce5c93cd44a15fae09722bfb2512c8",
-      "download_count": 1,
+      "download_count": 13,
       "created_at": "2026-12-03T13:27:33Z",
       "updated_at": "2026-12-03T13:27:34Z",
       "browser_download_url": "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8182503,
       "digest": "sha256:39464021394c0f2035cb25c923c2f320e748ef2a5981b4a7d174cffe97ce6c1f",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-03T13:27:33Z",
       "updated_at": "2026-12-03T13:27:34Z",
       "browser_download_url": "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_arm64.tar.gz"
@@ -258,14 +258,14 @@
   "body": "## Changelog\n* 26e49b44bf4cdad1623f086eb0e0b891ca1e863a Add return statements for CtrlP and CtrlR key events (#514)\n* b8f90cc19ebccd86e0689a90d650d3a8422be995 chore(deps): bump docker/build-push-action from 7.2.0 to 7.4.0 (#517)\n* 7a956e93bfa9225b2075a0ae6ecf3529c8d21e66 chore(deps): bump docker/metadata-action (#515)\n* adb6c7c4ca927904d365bfb7ac1ef698f38dd309 chore(deps): bump docker/setup-buildx-action from 4.3.0 to 4.4.1 (#518)\n* 2f8bbaba7d33016e6d06d82f247fd287b53b899b chore(deps): bump docker/setup-qemu-action from 4.2.0 to 4.4.0 (#516)\n* 42beba4a30483f92b5ff1889b7949ba829ba8446 chore(deps): consolidate Go and Docker action updates (#536)\n* 5847cadab0ba226b04a0db459840b3de083c9c52 feat: configurable cloudwatch log locations (#513)\n* 6ba1cc25ae18eab04055ffdf1680ed545770b560 fix(region): use the SDK-resolved region for SSM and footer (#532)\n* 9732ad6462639d7e592f22129ff83650c4d34764 fix: preserve profile region fallback for shell access (#535)\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/keidarcy/e1s/releases/467784092/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
-    "rocket": 1,
+    "rocket": 2,
     "eyes": 0
   }
 }
