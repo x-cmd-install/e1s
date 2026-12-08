@@ -48,12 +48,12 @@ Total: **9,758** lines of code across **78** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 3 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 3 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 10 | 0 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 3 | 13 | 0 | 1 | 0 | 0 |
-| 360d | 2025-12-11 | 8 | 37 | 0 | 5 | 0 | 0 |
-| last720d | 2024-12-16 | 18 | 66 | 0 | 18 | 0 | 101 |
+| 30d | 2026-11-08 | 1 | 3 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-09 | 1 | 3 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-09 | 1 | 10 | 0 | 1 | 0 | 11 |
+| last180d | 2026-06-11 | 3 | 13 | 0 | 1 | 0 | 17 |
+| 360d | 2025-12-13 | 8 | 37 | 0 | 5 | 0 | 51 |
+| last720d | 2024-12-18 | 17 | 63 | 0 | 17 | 0 | 97 |
 
 ## Release assets
 
@@ -66,15 +66,6 @@ Total: **9,758** lines of code across **78** files in the top 5 languages.
 | [e1s_2.1.0_windows_amd64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_amd64.tar.gz) | 8.9 MiB | `native/win/x64` |
 | [e1s_2.1.0_windows_arm64.tar.gz](https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_arm64.tar.gz) | 7.8 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/e1s). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.1.0` | ✅ latest |
-| Nix unstable | `2.0.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for e1s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `e1s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +75,4 @@ Install metadata for e1s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:29:10Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:06:00Z._
