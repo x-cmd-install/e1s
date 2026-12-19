@@ -48,12 +48,12 @@ Total: **9,758** lines of code across **78** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 2 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-19 | 1 | 3 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-19 | 1 | 9 | 0 | 1 | 0 | 11 |
-| last180d | 2026-06-21 | 3 | 12 | 0 | 1 | 0 | 14 |
-| 360d | 2025-12-23 | 8 | 37 | 0 | 5 | 0 | 51 |
-| last720d | 2024-12-28 | 17 | 63 | 0 | 17 | 0 | 97 |
+| 30d | 2026-11-19 | 1 | 2 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-20 | 1 | 3 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-20 | 1 | 9 | 0 | 1 | 0 | 11 |
+| last180d | 2026-06-22 | 3 | 11 | 0 | 1 | 0 | 14 |
+| 360d | 2025-12-24 | 8 | 37 | 0 | 5 | 0 | 51 |
+| last720d | 2024-12-29 | 17 | 62 | 0 | 17 | 0 | 97 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for e1s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:15:08Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:11:51Z._
