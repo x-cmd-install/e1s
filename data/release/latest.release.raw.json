@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9055424,
       "digest": "sha256:4c74ce92874647a8b89ca596505d9f846bbbd180e741ada536f758f853111d48",
-      "download_count": 5818,
+      "download_count": 6147,
       "created_at": "2026-12-03T13:27:33Z",
       "updated_at": "2026-12-03T13:27:34Z",
       "browser_download_url": "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_linux_amd64.tar.gz"

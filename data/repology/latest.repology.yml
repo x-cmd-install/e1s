@@ -1,3 +1,15 @@
+- repo: nix_stable_25_05
+  srcname: e1s
+  visiblename: e1s
+  version: 1.0.47
+  origversion: null
+  status: outdated
+  summary: "Easily Manage AWS ECS Resources in Terminal \U0001F431"
+  maintainers:
+    - zelo.urban@gmail.com
+    - contact@carlossless.io
+  licenses:
+    - MIT
 - repo: aur
   srcname: e1s
   binname: e1s
@@ -58,18 +70,6 @@
     - zelo.urban@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: e1s
-  visiblename: e1s
-  version: 1.0.47
-  origversion: null
-  status: outdated
-  summary: "Easily Manage AWS ECS Resources in Terminal \U0001F431"
-  maintainers:
-    - zelo.urban@gmail.com
-    - contact@carlossless.io
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: e1s
   visiblename: e1s
@@ -109,9 +109,9 @@
 - repo: nix_unstable
   srcname: e1s
   visiblename: e1s
-  version: 2.0.0
+  version: 2.1.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Easily Manage AWS ECS Resources in Terminal
   maintainers:
     - zelo.urban@gmail.com
